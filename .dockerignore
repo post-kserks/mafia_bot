@@ -1,0 +1,36 @@
+# Игнорируем системные файлы
+.git
+.gitignore
+README.md
+.dockerignore
+
+# Игнорируем виртуальное окружение
+venv/
+env/
+.venv/
+
+# Игнорируем кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Игнорируем IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Игнорируем временные файлы
+*.tmp
+*.log
+*.sqlite3
+
+# Игнорируем бэкапы
+backups/
+
+# Игнорируем локальные настройки (кроме примера)
+.env
+!/.env.example
